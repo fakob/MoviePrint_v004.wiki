@@ -1,8 +1,66 @@
-## WIP
+Work in progress
 
-Welcome to the MoviePrint_v004 wiki!
+# What is MoviePrint
+MoviePrint is a tool to create screenshots (MoviePrints) of entire movies in an instant.
+## What is a MoviePrint?
+A MoviePrint is an image made out of screenshots of a movie. It helps you present, analyse or remember movies with the help of a single image.
+* If you have lots of movies and try to keep an overview, 
+* Or you want to get a feel of a movie, its color or pace, 
+* Or you want to include some moods of movies in a presentation. 
+In all these cases MoviePrints are helpful.
 
-### There are 2 types of MoviePrints
+# Get started
+1. Drag in one or more movies
+  * The first movie is automatically displayed as a MoviePrint, where frames from the movie are captured in a regular interval
+2. Customise the look
+  * Basic settings
+    * Open the settings menu
+    * Change the column and row count and click Apply
+      * NOTE: If you only want to change the column count while keeping exactly these captured frames, you can unselect Change thumb count.
+    * Change margin and other options
+    * Change output path size and format
+  * Thumb specific
+    * Change the in- and outpoint for the movie via the IN and OUT buttons
+      * NOTE: Setting In and Outpoints will change all thumbs. So it is best to do that before you manipulate the individual thumbs.
+    * Change the frame of every single thumb via the scrub button <|> (click and drag)
+    * Add thumbs before or after via the + button
+    * Hide the thumbs via the HIDE button
+    * Move the thumbs around via drag and drop
+3. Save the MoviePrint
+  * or save all MoviePrints via the arrow to the right of the Save MoviePrint button
+
+# Basic documentation
+## Movie list
+* The movie list shows all added movies
+* Add one or more movies to the list via drag and drop or the `Add movies` button
+* Clear the movie list via the overflow menu in the header `Clear Movie list`
+* Import a MoviePrint
+  * Restore a MoviePrint by importing a previously exported JSON or PNG with embedded data. In case the movie location has been changed, use Replace Movie to point to the new location. -> See Export
+
+### Movie item
+* Each movie shows a thumbnail and some information
+* Each movie can contain one or more MoviePrints
+* Remove the movie from the list via the overflow menu of the movie `Remove from list`
+* Add a MoviePrint to a movie via the overflow menu `Add MoviePrint` -> See _Types of MoviePrints_
+
+### MoviePrint item
+* Toggle between `Grid view` and `Timeline view` via the overflow menu of the MoviePrint
+* Duplicate a MoviePrint via the overflow menu of the MoviePrint `Duplicate`
+* Export the MoviePrint as a JSON file via the overflow menu of the MoviePrint `Export`
+  - This file stores
+    * Path of the movie
+    * Frame numbers of the visible chosen frames
+    * Column count
+  * This lets you restore a MoviePrint at a later time via `Import MoviePrint`
+* Remove a MoviePrint via the overflow menu of the MoviePrint `Remove`
+
+## Settings menu
+
+
+## Embed data when saving a MoviePrint (PNG only)
+File path, column count and the selected frame numbers are embedded into the PNG file. This lets you restore a MoviePrint at a later time via Import MoviePrint. Embedding the data is activated by default. This can be changed in the settings menu.
+
+## Types of MoviePrints
 * Interval based (default)
 for quickly selecting a couple of nice frames
 * Shot based
@@ -20,3 +78,25 @@ for a more accurate representation of your movie.
 * Use the change thumb mode in the player view to choose a different frame for the thumb
 
 Of course switching between grid and timeline view is possible for both types. But only the shot based type has the notion of shots which makes the timeline view more valuable for this type.
+
+# Keyboard shortcuts
+* General
+  * 1 - Show/Hide Movie list
+  * 2 - Show/Hide Player view
+  * 3 - Show/Hide Settings
+  * A - Add Movies
+  * F - Show/Hide shot detection chart
+  * G - Toggle between grid view and timeline view
+  * M - Save MoviePrint
+  * S - Add MoviePrint (shot detection based)
+* For player view
+  * SPACE - Toggle between Cut/Merge and Change thumb mode
+  * SHIFT + Arrow left/right - Move 1 frame back/forward
+  * Arrow left/right - Move 10 frames back/forward
+  * ALT + Arrow left/right - Move 100 frames back/forward
+  * For Cut/Merge mode
+    * SHIFT + ALT + Arrow left/right - Jump to previous/next cut
+    * ENTER - Cut/Merge shot(s)
+  * For Change thumb mode
+    * SHIFT + ALT + Arrow left/right - Jump to previous/next thumb
+    * ENTER - Change thumb to use shown frame
