@@ -2,6 +2,9 @@ Work in progress
 
 # What is MoviePrint
 MoviePrint is a tool to create screenshots (MoviePrints) of entire movies in an instant.
+
+[![](http://img.youtube.com/vi/vRklHN0A2YU/0.jpg)](http://www.youtube.com/watch?v=vRklHN0A2YU "An introduction to using MoviePrint")
+
 ## What is a MoviePrint?
 A MoviePrint is an image made out of screenshots of a movie. It helps you present, analyse or remember movies with the help of a single image.
 * If you have lots of movies and try to keep an overview, 
@@ -78,6 +81,8 @@ for a more accurate representation of your movie.
 * Use the change thumb mode in the player view to choose a different frame for the thumb
 
 Of course switching between grid and timeline view is possible for both types. But only the shot based type has the notion of shots which makes the timeline view more valuable for this type.
+
+[![](http://img.youtube.com/vi/m4DOop9DiPQ/0.jpg)](http://www.youtube.com/watch?v=m4DOop9DiPQ "The 2 types of MoviePrints explained")
 
 # Keyboard shortcuts
 * General
