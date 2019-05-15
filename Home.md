@@ -1,5 +1,12 @@
 Work in progress
 
+### Minimum requirements
+MacOS 10.11.6 and later | Tested on MacOS 10.11.6
+Windows 7 and later | Tested on Windows 10
+
+### Known issues
+See [known issues](https://github.com/fakob/MoviePrint_v004/wiki/Known-issues) wiki page
+
 # What is MoviePrint
 MoviePrint is a tool to create screenshots (MoviePrints) of entire movies in an instant.
 
