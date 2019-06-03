@@ -6,6 +6,8 @@ Sometimes after MoviePrint crashed or was not properly shut down, the database w
 * If this does not work and you are on Windows -> see next issue
 
 # [Windows] MoviePrint shows a white screen after startup
+**Fixed in release [MoviePrint_v004 - v0.2.3](https://github.com/fakob/MoviePrint_v004/releases/download/0.2.3-windows-only)**
+
 The current version of MoviePrint on Windows needs Microsofts Visual C++ Redistributables to be installed. If you have installed MoviePrint, are trying to run it for the first time and only a white screen comes up it could be these files missing.
 
 ## Solution: 
