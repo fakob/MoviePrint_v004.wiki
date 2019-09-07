@@ -23,5 +23,5 @@ MacOS 10.11.6 and the use of a 3rd party program to unpack the zip file where th
 * Either
   * **Unpack** the zip file **with** Macs original **Archive Utility** (via ‘open with’ menu)
   * Or if available download and install MoviePrint via the dmg installer instead of the zip file
-    * Go to [latest release](https://github.com/fakob/MoviePrint_v004/releases/latest)
+    * Check [latest release](https://github.com/fakob/MoviePrint_v004/releases/latest)
 * After starting MoviePrint do Menu -> View -> Reset application
