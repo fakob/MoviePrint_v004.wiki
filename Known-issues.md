@@ -25,3 +25,17 @@ MacOS 10.11.6 and the use of a 3rd party program to unpack the zip file where th
   * Or if available download and install MoviePrint via the dmg installer instead of the zip file
     * Check [latest release](https://github.com/fakob/MoviePrint_v004/releases/latest)
 * After starting MoviePrint do Menu -> View -> Reset application
+
+# MacOS: Can't open MoviePrint on macOS Catalina
+macOS Catalina has introduced further security measures. Even though I am a registered developer at Apple, this is not enough with the new OS. Until I have implemented Apples stricter rules into MoviePrint's development pipeline, please use the following solution.
+
+## Solution:
+1. Delete the MoviePrint app file and if available its zip file
+1. Go to System preferences -> Security & Privacy -> General
+1. Set "Allow apps downloaded from" to "App Store and identified developers" (I am an identified developer from Apple!)
+1. Download MoviePrint again (Using the Safari browser)
+1. Unpack the zip file
+1. Right click the MoviePrint app icon and click Open
+  1. If you still get an error message
+  1. Go back to System preferences -> Security & Privacy -> General
+  1. Click 'Open Anyway' and enter your password
