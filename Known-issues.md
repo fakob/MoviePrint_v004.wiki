@@ -1,3 +1,6 @@
+# MoviePrint crashes on startup
+With MoviePrint 0.2.14 and up the minimum requirements have changed. Due to the face detection using a machine learning framework called tensorflow a [CPU with AVX support](https://en.wikipedia.org/wiki/Advanced_Vector_Extensions#CPUs_with_AVX) is required.
+
 # MoviePrint shows a white screen after startup
 Sometimes after MoviePrint crashed or was not properly shut down, the database where the settings and the movie list are stored could be corrupted. 
 
