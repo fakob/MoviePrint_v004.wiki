@@ -4,6 +4,10 @@ Work in progress
 MacOS 10.11.6 and later | Tested on MacOS 10.11.6
 Windows 7 and later | Tested on Windows 10
 
+MoviePrint 0.2.14 and up:
+A [CPU with AVX support](https://en.wikipedia.org/wiki/Advanced_Vector_Extensions#CPUs_with_AVX) is required.
+This is due to the introduction of face detection using a machine learning framework called tensorflow.
+
 ### Known issues
 See [known issues](https://github.com/fakob/MoviePrint_v004/wiki/Known-issues) wiki page
 
