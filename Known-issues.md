@@ -1,3 +1,9 @@
+# When saving a large MoviePrint, the MoviePrint is not complete/is missing the last rows
+When saving a MoviePrint, every thumb is captured in its full resolution. A hidden render window then places and renders the images so they can be saved as a MoviePrint. When using a large selected output size combined with a large frame size (width and height of the movie), it could happen that this render window, might reach a memory limit and therefore fails to complete saving the image.
+
+## Solution:
+You could try to create a smaller sized version of the video (smaller width and height), use the "Replace movie" feature to switch it out while keeping the thumb selection and then try saving it again.
+
 # MoviePrint crashes on startup
 With MoviePrint 0.2.14 and up the minimum requirements have changed. Due to the face detection using a machine learning framework called tensorflow a [CPU with AVX support](https://en.wikipedia.org/wiki/Advanced_Vector_Extensions#CPUs_with_AVX) is required.
 
